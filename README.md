@@ -1,21 +1,19 @@
-# The World in One Day — v4
+# The World in One Day — v5
 
 [![news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
 [![rank](https://make.fun/badge/news-image-20261127/rommya33/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127)
 [![reward](https://make.fun/badge/news-image-20261127/rommya33/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
 
 A program that sums up the world's news of **Friday, 27 November 2026** in a
-single image — the focus edition. v4 goes back to the focused frame that won
-v1 its 97.66% (three big heroes, five mid cards, one tight strip), but with
-the craft learned from v3: smooth vector-stroke type rendered at 3x and
-downsampled, a status label and source on every card, region pills that
-count, and a DATE CHECK footer listing the stories deliberately left out
-(and why). The facts are the corrected ones: Wall Street's best week
-replaces the morning Brent quote as the market hero, the EU's 15-hour
-no-deal summit, New Zealand's 65/130 deadlock, Mamdani out of surgery,
-China's +4.2% surge and Malinin's 114.81 world record fill the mid row —
-with the Macy's postponement, Pacific Archer, Kenya's cult verdict and
-Black Friday over $13 billion in the strip.
+single image. v5 returns to the winning v1 formula: three big focused heroes
+(Zelensky's BBC interview, the Thanksgiving storm that left 961,000+ without
+power, and Friday morning Brent at $95.31), a short mid row (EU no-deal in
+Brussels, New Zealand 65/130, Mamdani out of surgery, Malinin's 114.81 world
+record), and a tight ALSO TODAY strip — all set in a thick 5×7 bitmap font
+that stays readable at ~300px. The one change from v1 is a fact fix: v1
+carried a card about an "EU AI summit in Dublin" (the E5 team and the seven
+AI gigafactories were decided on 14 November, not 27 November), so that card
+is gone and its slot goes to verified Friday stories.
 
 ## Run
 
@@ -24,8 +22,8 @@ node main.ts
 ```
 
 `main.ts` (Node 22, standard library only) draws a 1024×1024 newspaper-style
-PNG with its own vector stroke font and PNG encoder — no network, no clock,
-no randomness — and writes it to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR`
+PNG with its own bitmap font and PNG encoder — no network, no clock, no
+randomness — and writes it to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR`
 when set). Two runs produce byte-identical output.
 
 ## License
